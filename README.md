@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Mary</h1>
-<h3 align="center">A Technical and Analytic Software Engineer from Arizona.</h3>
+<h3 align="center">A Technical and Analytic Web Developer from Arizona.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mclaytn&label=Profile%20views&color=0e75b6&style=flat" alt="mclaytn" /> </p>
 
-- 🔭 I’m currently working on Portfolio[TBD]
+- 🔭 I’m currently working on Portfolio[https://www.maryclaydesign.com/]
 - 🌱 I’m currently learning **Refreshers on Javascript and C# **
 
 - 💬 Ask me about **AI Agents such as Gemini, and Cursor**
