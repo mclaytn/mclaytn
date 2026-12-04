@@ -4,7 +4,7 @@
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mclaytn&label=Profile%20views&color=0e75b6&style=flat" alt="mclaytn" /> </p>
 
 - 🔭 Portfolio: https://maryclaydesign.figma.site
-- 🌱 I’m currently learning ** Typescript **
+- 🌱 I’m currently learning **Typescript**
 
 - 💬 Ask me about **Figma and Adobe XD**
 
